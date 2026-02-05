@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>视频演示与内容描述</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --bg-color: #f4f7f6;
+            --text-color: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            max-width: 800px;
+            background: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .video-wrapper {
+            width: 100%;
+            border-radius: 8px;
+            overflow: hidden;
+            background: #000;
+            margin-bottom: 20px;
+        }
+
+        video {
+            width: 100%;
+            display: block;
+        }
+
+        .description-section {
+            padding: 10px 5px;
+        }
+
+        .description-section h2 {
+            color: var(--primary-color);
+            border-left: 5px solid #3498db;
+            padding-left: 15px;
+            margin-bottom: 15px;
+        }
+
+        .meta-info {
+            font-size: 0.9em;
+            color: #7f8c8d;
+            margin-bottom: 15px;
+        }
+
+        .content-body {
+            font-size: 1.1em;
+            white-space: pre-line; /* 保留换行 */
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>视频标题：大自然之美</h1>
+    </header>
+
+    <div class="video-wrapper">
+        <video controls poster="https://via.placeholder.com/800x450?text=点击播放视频">
+            <source src="s.mp4" type="video/mp4">
+            您的浏览器不支持 HTML5 视频标签。
+        </video>
+    </div>
+
+    <div class="description-section">
+        <h2>视频描述</h2>
+        <div class="content-body">
+            s
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
